@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clinik Digital</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="logo-container">
+            <img src="images/image-logo.png" alt="Logo INIK" class="logo-img">
+            <div class="brand-name">
+                <h1>INIK</h1>
+                <span>D I G I T A L E</span>
+            </div>
+        </div>
+
+        <nav class="navbar" id="navbar">
+            <a href="#" class="nav-link active" data-page="accueil">Accueil</a>
+            <a href="#" class="nav-link" data-page="apropos">À Propos</a>
+            <a href="#" class="nav-link" data-page="solutions">Solutions</a>
+            <a href="#" class="nav-link" data-page="audit-conseil">Audit et Conseil</a>
+            <a href="#" class="nav-link" data-page="formation">Formation</a>
+            <a href="#" class="nav-link" data-page="contact">Contact</a>
+        </nav>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobileMenu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <!-- MENU MOBILE -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+        <nav class="mobile-nav">
+            <a href="#" class="mobile-link" data-page="accueil"> Accueil</a>
+            <a href="#" class="mobile-link" data-page="apropos">À propos</a>
+            <a href="#" class="mobile-link" data-page="solutions">Solutions</a>
+            <a href="#" class="mobile-link" data-page="audit-conseil">Audit et Conseil</a>
+            <a href="#" class="mobile-link" data-page="formation">Formation</a>
+            <a href="#" class="mobile-link" data-page="contact">Contact</a>
+        </nav>
+        <svg class="mobile-circle" viewBox="0 0 460 460" aria-hidden="true">
+            <circle cx="230" cy="230" r="225" pathLength="1000" />
+        </svg>
+    </div>
+
+    <!-- CONTENU -->
+    <main id="main">
+
+        <!-- =========================================
+             PAGE ACCUEIL
+        ========================================== -->
+        <section id="accueil" class="page active">
+            
+            <!-- RUBAN ACCUEIL -->
+            <svg class="ribbon" id="ribbon-accueil" aria-hidden="true" focusable="false"></svg>
+
+            <section class="hero-accueil">
+                <div class="hero-overlay"></div>
+                <div class="hero-container">
+                    <div class="hero-content">
+                        <span class="hero-subtitle">LE NUMÉRIQUE, SOUS TOUTES SES FORMES</span>
+                        <h1>L’ingénierie informatique au service de vos ambitions<span></span></h1>
+                        <p class="hero-description">
+                            
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="#solutions" class="hero-btn hero-btn-primary hero-page-link" data-page="solutions">
+                                Découvrir nos solutions
+                                <span class="hero-arrow">→</span>
+                            </a>
+                            <a href="#contact" class="hero-btn hero-btn-secondary hero-page-link" data-page="contact">
+                                Parlons de votre projet
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="about-intro">
+                <div class="about-container">
+                    <div class="about-left">
+                        <span class="about-label">QUI SOMMES-NOUS</span>
+                        <h2>Une solution informatique d’excellence.</h2>
+                    </div>
+                    <div class="about-right">
+                        <p>Clinik Digitale SARL est implantée à Cotonou capitale économique du Bénin. L’entreprise est spécialisée dans la conception, la fourniture et la mise en œuvre de solutions complètes dans le domaine des technologies de l’information.</p>
+                        <a href="#apropos" class="about-button hero-page-link" data-page="apropos">
+                            Découvrir l’entreprise <span>→</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="expertises-section section dark" id="expertises">
+                <div class="expertises-container">
+                    <div class="expertises-header">
+                        <span class="expertises-label">NOS EXPERTISES</span>
+                        <h2>Des solutions pensées<br>sur mesure.</h2>
+                    </div>
+                    <div class="expertises-grid">
+                        <article class="expertise-item">
+                            <h3>INTÉGRATION DE SOLUTIONS MÉTIERS</h3>
+                            <div class="expertise-line"><span></span><span></span></div>
+                            <p>Nous intégrons des logiciels à votre environnement informatique pour assurer leur coordination et le partage fluide des données.</p>
+                        </article>
+                        <article class="expertise-item">
+                            <h3>DÉVELOPPEMENT SPÉCIFIQUE</h3>
+                            <div class="expertise-line"><span></span><span></span></div>
+                            <p>Nous optimisons l'intégration de vos applications et données grâce à des outils et rapports fournissant des informations fiables et utiles à votre entreprise.</p>
+                        </article>
+                        <article class="expertise-item">
+                            <h3>ÉTUDE, AUDIT, CONSEIL ET CAHIER DES CHARGES</h3>
+                            <div class="expertise-line"><span></span><span></span></div>
+                            <p>Nous vous conseillons dans le choix de solutions adaptées, la définition du cahier des charges et la planification de votre projet, en tenant compte de vos besoins et contraintes techniques.</p>
+                        </article>
+                        <article class="expertise-item">
+                            <h3>COMMUNICATION ET MARKETING DIGITAL</h3>
+                            <div class="expertise-line"><span></span><span></span></div>
+                            <p>Gestion des réseaux sociaux, SEO, marketing digital, transformation numérique, audiovisuel, design, rédaction web, événementiel, applications sur mesure et formation..</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="gestion-showcase" aria-labelledby="gestion-showcase-title">
+                <div class="gestion-showcase-container">
+                    <span class="gestion-showcase-kicker">SOLUTIONS DE GESTION</span>
+                    <h2 id="gestion-showcase-title">Sage, Perfecto,<br>Microsoft.</h2>
+                    <p class="gestion-showcase-description">Des solutions de gestion présentées dans l'offre de Clinik Digitale pour mieux piloter l'activité des organisations.</p>
+                    <a href="#solutions" class="gestion-showcase-button hero-page-link" data-page="solutions">
+                        Voir les solutions de gestion <span aria-hidden="true">→</span>
+                    </a>
+                </div>
+                <div class="gestion-logo-marquee" aria-label="Nos partenaires et solutions">
+                    <div class="gestion-logo-track"></div>
+                </div>
+            </section>
+
+            <section class="cta-section">
+                <div class="cta-container">
+                    <div class="cta-content">
+                        <h2>Donnons vie à vos projets numériques.</h2>
+                        <p>Échangeons autour de votre projet informatique.</p>
+                    </div>
+                    <div class="cta-action">
+                        <a href="#contact" class="cta-btn hero-page-link" data-page="contact">
+                            Nous contacter <span aria-hidden="true">→</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+        </section> <!-- FIN DE LA PAGE ACCUEIL -->
+
+
+        <!-- =========================================
+             PAGE À PROPOS
+        ========================================== -->
+        <section id="apropos" class="page">
+            
+            <!-- RUBAN À PROPOS -->
+            <svg class="ribbon" id="ribbon-apropos" aria-hidden="true" focusable="false"></svg>
+
+            <div class="page-hero">
+                <div class="page-hero__bg" aria-hidden="true"><div class="page-hero__grid"></div></div>
+                <div class="about-page-container">
+                    <div class="about-page-content">
+                        <span class="about-page-kicker">À PROPOS DE NOUS</span>
+                        <h1>L’expertise au service de l’excellence.</h1>
+                        <p>Clinik Digitale SARL conçoit, fournit et met en œuvre des solutions complètes dans le domaine des technologies de l’information.</p>
+                    </div>
+                </div>
+            </div>
+
+             <div class="about-institution-container">
+        <div class="about-institution-grid">
+            
+            <!-- Colonne Gauche -->
+            <div class="about-institution-left">
+                <span class="about-institution-kicker">PRÉSENTATION INSTITUTIONNELLE</span>
+                <h2>Un accompagnement sur mesure.</h2>
+            </div>
+
+            <!-- Colonne Droite -->
+            <div class="about-institution-right">
+                <p>
+                    Clinik Digitale SARL, société à responsabilité limitée au capital social de 2 000 000 FCFA, est une entreprise implantée à Cotonou capitale économique du Bénin.
+                </p>
+                <p>
+                    Elle est spécialisée dans la conception, la fourniture et la mise en œuvre de solutions complètes dans le domaine des technologies de l'information.
+                </p>
+                <p>
+                    Chaque projet est pensé sur mesure afin de répondre précisément aux besoins, aux contraintes et aux ambitions de nos clients, qu'il s'agisse de petites structures, de jeunes entreprises ou d'institutions.
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- NOUVEAU BLOC : Toutes les étapes d'un projet -->
+<div class="about-project-steps-container">
+    <div class="about-project-steps-grid">
+        
+        <!-- Colonne Gauche -->
+        <div class="about-project-steps-left">
+            <span class="about-project-kicker">EXPERTISE DE L'ÉQUIPE</span>
+            <h2>Toutes les étapes d’un projet.</h2>
+        </div>
+
+        <!-- Colonne Droite -->
+        <div class="about-project-steps-right">
+            <p>
+                L'équipe s'appuie sur une expérience diversifiée dans les métiers des systèmes d'information. Cette expertise couvre les différentes étapes d'un projet et permet d'accompagner les clients dans leurs projets informatiques et leur transformation numérique.
+            </p>
+            
+            <ol class="project-steps-list">
+                <li>
+                    <span class="step-number">1</span>
+                    <span class="step-text">Analyse des besoins</span>
+                </li>
+                <li>
+                    <span class="step-number">2</span>
+                    <span class="step-text">Conception</span>
+                </li>
+                <li>
+                    <span class="step-number">3</span>
+                    <span class="step-text">Déploiement</span>
+                </li>
+                <li>
+                    <span class="step-number">4</span>
+                    <span class="step-text">Formation des utilisateurs</span>
+                </li>
+                <li>
+                    <span class="step-number">5</span>
+                    <span class="step-text">Suivi</span>
+                </li>
+            </ol>
+        </div>
+
+    </div>
+</div>
+
+<!-- NOUVEAU BLOC : NOS ENGAGEMENTS -->
+<section id="engagements" class="engagements-section section dark">
+    <div class="engagements-container">
+        
+        <div class="engagements-header">
+            <span class="engagements-label">NOS ENGAGEMENTS</span>
+            <h2>Ce que nous mettons au<br>service de nos clients.</h2>
+        </div>
+
+        <div class="engagements-grid">
+            
+            <!-- Carte 1 : Efficacité -->
+            <article class="engagement-card">
+                <div class="engagement-icon">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <h3>Efficacité</h3>
+                <p>Nous mettons tout en œuvre pour livrer des solutions rapides, performantes et alignées sur les objectifs de nos clients. Grâce à des méthodes de travail éprouvées et à une organisation rigoureuse, nous cherchons à respecter les délais convenus, à limiter les imprévus et à optimiser les ressources.</p>
+            </article>
+
+            <!-- Carte 2 : Personnel professionnel -->
+            <article class="engagement-card">
+                <div class="engagement-icon">
+                    <i class="fas fa-user-check"></i>
+                </div>
+                <h3>Personnel professionnel</h3>
+                <p>Notre équipe est composée de professionnels qualifiés, expérimentés et en veille permanente sur les évolutions technologiques. Chaque collaborateur s'engage à offrir un service de qualité, à rester à l'écoute des besoins et à faire preuve de rigueur et de transparence.</p>
+            </article>
+
+            <!-- Carte 3 : Support 24/7 -->
+            <article class="engagement-card">
+                <div class="engagement-icon">
+                    <i class="fas fa-headset"></i>
+                </div>
+                <h3>Support 24/7</h3>
+                <p>Notre assistance est disponible à tout moment, de jour comme de nuit, tous les jours de la semaine. En cas de question, de difficulté technique ou d'urgence, notre équipe intervient pour apporter une réponse et contribuer à la continuité de votre activité.</p>
+            </article>
+
+            <!-- Carte 4 : Des prix équitables -->
+            <article class="engagement-card">
+                <div class="engagement-icon">
+                    <i class="fas fa-hand-holding-usd"></i>
+                </div>
+                <h3>Des prix équitables</h3>
+                <p>Nous proposons des tarifs justes et transparents, en adéquation avec la qualité de nos prestations et les moyens de nos clients. Nos offres sont conçues pour apporter un bon rapport qualité-prix.</p>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- BANNIÈRE CTA (Réutilisée de l'accueil) -->
+<section class="cta-section">
+    <div class="cta-container">
+        
+        <div class="cta-content">
+            <h2>Parlons de votre projet.</h2>
+            <p>Décrivez-nous votre besoin : nous reviendrons vers vous.</p>
+        </div>
+
+        <div class="cta-action">
+            <!-- Le lien utilise la classe existante pour déclencher le changement de page -->
+            <a href="#contact" class="cta-btn hero-page-link" data-page="contact">
+                Nous contacter
+                <span aria-hidden="true">→</span>
+            </a>
+        </div>
+
+    </div>
+</section>
+
+        </section>
+
+
+        <!-- =========================================
+     PAGE SOLUTIONS
+========================================== -->
+<section id="solutions" class="page">
+    
+    <!-- RUBAN ANIMÉ SPÉCIFIQUE AUX SOLUTIONS -->
+    <svg class="ribbon" id="ribbon-solutions" aria-hidden="true" focusable="false"></svg>
+
+    <div class="page-hero">
+        <div class="page-hero__bg" aria-hidden="true"><div class="page-hero__grid"></div></div>
+        <div class="solutions-page-container">
+            <div class="solutions-page-content">
+
+                <!-- Titre et contenu -->
+                <span class="solutions-page-kicker">NOS SOLUTIONS</span>
+                <h1>Des solutions adaptées à vos besoins.</h1>
+                <p>Intégration de solutions métiers, développement spécifique et solutions de gestion : des réponses construites autour de vos méthodes de travail.</p>
+                
+            </div>
+        </div>
+    </div>
+
+    <!-- NOUVEAU BLOC : INTÉGRATION DE SOLUTIONS MÉTIERS -->
+<div class="solutions-integration-container">
+    <div class="solutions-integration-grid">
+        
+        <!-- Colonne Gauche : Titre -->
+        <div class="solutions-integration-left">
+            <span class="solutions-integration-kicker">INTÉGRATION DE SOLUTIONS MÉTIERS</span>
+            <h2>Des outils connectés dans un même environnement.</h2>
+        </div>
+
+        <!-- Colonne Droite : Textes -->
+        <div class="solutions-integration-right">
+            <p>Nous sommes spécialisés dans la mise en place de différents logiciels au sein d'un environnement informatique existant.</p>
+            <p>Ces solutions s'adaptent à l'organisation de l'entreprise et peuvent fonctionner de manière coordonnée, tout en permettant le partage fluide des données.</p>
+            <p>L'objectif est de faciliter le fonctionnement des activités, d'améliorer la circulation de l'information et d'optimiser les processus de gestion.</p>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- NOUVEAU BLOC : DÉVELOPPEMENT SPÉCIFIQUE -->
+<div class="solutions-dev-container">
+    <div class="solutions-dev-grid">
+        
+        <!-- Colonne Gauche : Titre et Textes -->
+        <div class="solutions-dev-left">
+            <span class="solutions-dev-kicker">DÉVELOPPEMENT SPÉCIFIQUE</span>
+            <h2>Des outils conçus sur mesure.</h2>
+            
+            <p>Nous mettons à votre disposition des outils conçus pour optimiser l'intégration de vos applications et de vos données.</p>
+            <p>Chaque entreprise ayant ses propres méthodes de travail, nous développons des programmes et des états spécifiques, pensés sur mesure, qui permettent d'obtenir des informations précises et fiables au moment où elles sont nécessaires.</p>
+            
+            <!-- Tags / Pilules -->
+            <div class="solutions-dev-tags">
+                <span>Réduire les tâches répétitives</span>
+                <span>Limiter les risques d'erreur</span>
+                <span>Faciliter la prise de décision</span>
+            </div>
+
+            <p>Ces outils peuvent également évoluer et être enrichis en fonction des besoins de l'entreprise.</p>
+        </div>
+
+        <!-- Colonne Droite : Grille de 4 cartes -->
+        <div class="solutions-dev-right">
+            <div class="solutions-dev-cards">
+                
+                <!-- Carte 1 -->
+                <article class="dev-card">
+                    <div class="dev-card-icon"><i class="fas fa-chart-pie"></i></div>
+                    <h3>Tableaux de bord personnalisés</h3>
+                    <p>Des informations précises et fiables au moment où elles sont nécessaires.</p>
+                </article>
+
+                <!-- Carte 2 -->
+                <article class="dev-card">
+                    <div class="dev-card-icon"><i class="fas fa-chart-bar"></i></div>
+                    <h3>Rapports spécifiques</h3>
+                    <p>Des états conçus sur mesure, selon vos méthodes de travail.</p>
+                </article>
+
+                <!-- Carte 3 -->
+                <article class="dev-card">
+                    <div class="dev-card-icon"><i class="fas fa-exchange-alt"></i></div>
+                    <h3>Échanges automatisés entre logiciels</h3>
+                    <p>Une meilleure intégration de vos applications et de vos données.</p>
+                </article>
+
+                <!-- Carte 4 -->
+                <article class="dev-card">
+                    <div class="dev-card-icon"><i class="fas fa-cogs"></i></div>
+                    <h3>Outils adaptés aux processus internes</h3>
+                    <p>Des outils pensés autour de l'organisation de votre entreprise.</p>
+                </article>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+<!-- NOUVEAU BLOC : SOLUTIONS DE GESTION -->
+<div class="solutions-gestion-section">
+    <div class="solutions-gestion-container">
+        <div class="solutions-gestion-grid">
+            
+            <!-- Colonne Gauche -->
+            <div class="solutions-gestion-left">
+                <span class="solutions-gestion-kicker">SOLUTIONS DE GESTION</span>
+                <h2>Des solutions pour mieux<br>piloter votre activité.</h2>
+                <p>Clinik Digitale présente dans son offre les solutions de gestion suivantes, destinées à structurer les activités, faciliter le suivi des opérations et améliorer l'organisation des entreprises.</p>
+                
+                <ul class="solutions-gestion-list">
+                    <li><span>—</span> Structurer les activités</li>
+                    <li><span>—</span> Faciliter le suivi des opérations</li>
+                    <li><span>—</span> Améliorer l'organisation</li>
+                </ul>
+            </div>
+
+            <!-- Colonne Droite -->
+            <div class="solutions-gestion-right">
+                <div class="gestion-cards-grid">
+                    <!-- Carte 1 -->
+                    <div class="gestion-card">
+                        <h3>Sage</h3>
+                        <p>Solution de gestion</p>
+                    </div>
+                    <!-- Carte 3 -->
+                    <div class="gestion-card">
+                        <h3>Perfecto</h3>
+                        <p>Solution de gestion</p>
+                    </div>
+                    <!-- Carte 4 -->
+                    <div class="gestion-card">
+                        <h3>Microsoft</h3>
+                        <p>Solution de gestion</p>
+                    </div>
+                </div>
+                <p class="gestion-legal-text">Sage, Axelor et Perfecto sont des marques de leurs éditeurs respectifs.</p>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- NOUVEAU BLOC : CTA (APPEL À L'ACTION) -->
+<div class="solutions-cta-section">
+    <div class="solutions-cta-container">
+        <div class="solutions-cta-content">
+            <h2>Donnons vie à vos projets<br>numériques.</h2>
+            <p>Échangeons autour de votre projet informatique.</p>
+        </div>
+        <div class="solutions-cta-action">
+            <a href="#contact" class="cta-btn hero-page-link" data-page="contact">
+                Nous contacter <span aria-hidden="true">→</span>
+            </a>
+        </div>
+    </div>
+</div>
+</section>
+        
+        <!-- =========================================
+             PAGE AUDIT ET CONSEIL
+        ========================================== -->
+        <section id="audit-conseil" class="page">
+
+            <!-- RUBAN AUDIT ET CONSEIL -->
+            <svg class="ribbon" id="ribbon-audit" aria-hidden="true" focusable="false"></svg>
+
+            <!-- Premier bloc : fond dégradé + grille -->
+            <div class="page-hero">
+                <div class="page-hero__bg" aria-hidden="true"><div class="page-hero__grid"></div></div>
+                <div class="about-page-container">
+                    <div class="about-page-content">
+                        <nav class="breadcrumb" aria-label="Fil d’Ariane">
+                            <a href="#accueil" class="hero-page-link" data-page="accueil">Accueil</a>
+                            <span aria-hidden="true">/</span>
+                            <span class="current" aria-current="page">Étude, audit et conseils</span>
+                        </nav>
+                        <span class="about-page-kicker">ÉTUDE, AUDIT ET CONSEILS</span>
+                        <h1>Tout projet réussi commence par vos besoins.</h1>
+                        <p>Nous analysons votre organisation, vos outils actuels et vos objectifs, puis nous vous conseillons afin de trouver ensemble la solution informatique la plus adaptée.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Notre approche -->
+            <div class="audit-approach-container">
+                <div class="audit-approach-left">
+                    <span class="audit-approach-label">NOTRE APPROCHE</span>
+                    <h2>Comprendre avant de recommander.</h2>
+                </div>
+                <div class="audit-lit">
+                    <p>Nous réalisons des études et des audits de votre environnement informatique pour identifier les points forts, les difficultés et les possibilités d’amélioration.</p>
+                    <p>Nous définissons ensuite avec vous un cahier des charges fonctionnel prenant en compte les aspects techniques et les contraintes d’utilisation de votre projet.</p>
+                    <p>Nous vous accompagnons dans la structuration technique de votre solution ainsi que dans la définition de son planning de réalisation.</p>
+                </div>
+            </div>
+
+            <!-- Le parcours (section bleue) -->
+            <section class="audit-parcours section dark">
+                <div class="audit-parcours-container">
+                    <div class="audit-parcours-header">
+                        <span class="audit-parcours-label">LE PARCOURS</span>
+                        <h2>Cinq étapes, du besoin au projet structuré.</h2>
+                    </div>
+                    <div class="audit-steps-wrap">
+                        <span class="audit-steps__track" aria-hidden="true"><span class="audit-steps__fill"></span></span>
+                        <ol class="audit-steps">
+                            <li class="audit-step"><span class="audit-step__n">1</span><h3>Compréhension des besoins</h3><p>Analyse de votre organisation, de vos outils actuels et de vos objectifs.</p></li>
+                            <li class="audit-step"><span class="audit-step__n">2</span><h3>Étude de l’existant</h3><p>Étude et audit de l’environnement informatique pour identifier les points forts, les difficultés et les possibilités d’amélioration.</p></li>
+                            <li class="audit-step"><span class="audit-step__n">3</span><h3>Analyse et recommandations</h3><p>Des conseils pour trouver ensemble la solution informatique la plus adaptée.</p></li>
+                            <li class="audit-step"><span class="audit-step__n">4</span><h3>Cahier des charges</h3><p>Définition d’un cahier des charges fonctionnel prenant en compte les aspects techniques et les contraintes d’utilisation.</p></li>
+                            <li class="audit-step"><span class="audit-step__n">5</span><h3>Structuration du projet</h3><p>Accompagnement dans la structuration technique de la solution et la définition de son planning de réalisation.</p></li>
+                        </ol>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Bannière CTA -->
+            <section class="cta-section">
+                <div class="cta-container">
+                    <div class="cta-content">
+                        <h2>Un projet à structurer ?</h2>
+                        <p>Parlons de vos besoins et de votre environnement informatique.</p>
+                    </div>
+                    <div class="cta-action">
+                        <a href="#contact" class="cta-btn hero-page-link" data-page="contact">
+                            Nous contacter <span aria-hidden="true">→</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+        </section>
+        <!-- =========================================
+             PAGE FORMATION
+        ========================================== -->
+        <section id="formation" class="page">
+
+            <!-- RUBAN « FLUX » (version PC uniquement) -->
+            <svg class="ribbon-formation" id="ribbon-formation" aria-hidden="true" focusable="false"></svg>
+
+            <!-- Premier bloc : fond dégradé + grille -->
+            <div class="page-hero">
+                <div class="page-hero__bg" aria-hidden="true"><div class="page-hero__grid"></div></div>
+                <div class="about-page-container">
+                    <div class="about-page-content">
+                        <nav class="breadcrumb" aria-label="Fil d’Ariane">
+                            <a href="#accueil" class="hero-page-link" data-page="accueil">Accueil</a>
+                            <span aria-hidden="true">/</span>
+                            <span class="current" aria-current="page">Formation</span>
+                        </nav>
+                        <span class="about-page-kicker">FORMATION</span>
+                        <h1>Faites monter vos équipes en compétence.</h1>
+                        <p>Clinik Digitale organise des formations dans ses locaux ou directement sur le site du client, selon ce qui est le plus adapté à son organisation.</p>
+                        <div class="formation-hero-actions">
+                            <a href="#contact" class="hero-btn hero-btn-primary hero-page-link" data-page="contact" data-sujet="formation">
+                                Demander des renseignements
+                                <span class="hero-arrow">→</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modalités -->
+            <div class="formation-modalites-container">
+                <span class="formation-kicker">MODALITÉS</span>
+                <h2>Où et comment se déroulent les formations.</h2>
+
+                <div class="formation-cards">
+                    <article class="formation-card">
+                        <div class="formation-card-icon"><i class="bi bi-building"></i></div>
+                        <h3>Dans nos locaux</h3>
+                        <p>Des formations organisées dans les locaux de Clinik Digitale.</p>
+                    </article>
+                    <article class="formation-card">
+                        <div class="formation-card-icon"><i class="bi bi-geo-alt"></i></div>
+                        <h3>Chez le client</h3>
+                        <p>Des formations organisées directement sur le site du client, selon ce qui est le plus adapté à son organisation.</p>
+                    </article>
+                    <article class="formation-card">
+                        <div class="formation-card-icon"><i class="bi bi-laptop"></i></div>
+                        <h3>Cas pratiques</h3>
+                        <p>Des cas pratiques réalisés sur le logiciel concerné, pour une utilisation concrète des acquis au quotidien.</p>
+                    </article>
+                </div>
+            </div>
+
+            <!-- Niveaux d'apprentissage (sans schéma) -->
+            <section class="formation-levels">
+                <div class="formation-levels-container">
+                    <div class="formation-levels-grid">
+                        <div class="formation-levels-left">
+                            <span class="formation-kicker">NIVEAUX D’APPRENTISSAGE</span>
+                            <h2>Du débutant à l’utilisateur confirmé.</h2>
+                        </div>
+                        <div class="formation-lit">
+                            <p>Chaque formation est ajustée au niveau de maîtrise des logiciels des participants. L’objectif est d’aider les collaborateurs à gagner en autonomie et à mieux exploiter leurs outils de travail.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Thématiques (section bleue) -->
+            <section class="formation-themes section dark">
+                <div class="formation-themes-container">
+                    <div class="formation-themes-header">
+                        <span class="formation-themes-label">THÉMATIQUES</span>
+                        <h2>Selon les besoins de vos équipes.</h2>
+                        <p class="formation-themes-intro">Les formations peuvent porter sur la maîtrise technique des logiciels ou sur des thématiques plus générales, comme la gestion des ressources humaines ou la gestion des temps.</p>
+                    </div>
+
+                    <div class="formation-themes-grid">
+                        <article class="formation-theme-card">
+                            <div class="formation-theme-icon"><i class="bi bi-gear-wide-connected"></i></div>
+                            <h3>Maîtrise technique des logiciels</h3>
+                        </article>
+                        <article class="formation-theme-card">
+                            <div class="formation-theme-icon"><i class="bi bi-people"></i></div>
+                            <h3>Gestion des ressources humaines</h3>
+                        </article>
+                        <article class="formation-theme-card">
+                            <div class="formation-theme-icon"><i class="bi bi-clock-history"></i></div>
+                            <h3>Gestion des temps</h3>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Bannière CTA -->
+            <section class="cta-section">
+                <div class="cta-container">
+                    <div class="cta-content">
+                        <h2>Une formation pour vos équipes ?</h2>
+                        <p>Contactez-nous pour obtenir des renseignements.</p>
+                    </div>
+                    <div class="cta-action">
+                        <a href="#contact" class="cta-btn hero-page-link" data-page="contact" data-sujet="formation">
+                            Demander des renseignements <span aria-hidden="true">→</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+        </section>
+        <!-- =========================================
+             PAGE CONTACT
+        ========================================== -->
+        <section id="contact" class="page">
+
+            <!-- RUBAN CONTACT (version PC uniquement) -->
+            <svg class="ribbon" id="ribbon-contact" aria-hidden="true" focusable="false"></svg>
+
+            <!-- Premier bloc : fond dégradé + grille -->
+            <div class="page-hero">
+                <div class="page-hero__bg" aria-hidden="true"><div class="page-hero__grid"></div></div>
+                <div class="about-page-container">
+                    <div class="about-page-content">
+                        <nav class="breadcrumb" aria-label="Fil d’Ariane">
+                            <a href="#accueil" class="hero-page-link" data-page="accueil">Accueil</a>
+                            <span aria-hidden="true">/</span>
+                            <span class="current" aria-current="page">Contact</span>
+                        </nav>
+                        <span class="about-page-kicker">CONTACT</span>
+                        <h1>Donnons vie à vos projets numériques.</h1>
+                        <p>Vous souhaitez développer une solution informatique, améliorer la gestion de votre organisation ou bénéficier d’un accompagnement numérique ? Échangeons autour de votre projet.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Coordonnées + formulaire -->
+            <div class="contact-container">
+                <div class="contact-grid">
+
+                    <!-- Colonne Gauche : coordonnées -->
+                    <div class="contact-left">
+                        <span class="contact-kicker">COORDONNÉES</span>
+                        <h2>Appelez-nous ou écrivez-nous.</h2>
+
+                        <div class="contact-tels">
+                            <a class="contact-tel" href="tel:+22962616124">
+                                <i class="fas fa-phone-alt"></i>
+                                <span><small>Téléphone</small>+229 62 61 61 24</span>
+                            </a>
+                            <a class="contact-tel" href="tel:+2290141230707">
+                                <i class="fas fa-phone-alt"></i>
+                                <span><small>Téléphone</small>+229 01 41 23 07 07</span>
+                            </a>
+                        </div>
+
+                        <ul class="contact-infos">
+                            <li><i class="fas fa-map-marker-alt"></i> Entreprise implantée au Sénégal et au Bénin.</li>
+                            <li><i class="fas fa-headset"></i> Assistance disponible de jour comme de nuit, tous les jours de la semaine.</li>
+                            <li><i class="fas fa-envelope"></i> Adresse e-mail et adresse précise : bientôt communiquées.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Colonne Droite : formulaire -->
+                    <form class="contact-form" id="contactForm" novalidate>
+                        <label>Nom
+                            <input type="text" name="nom" required autocomplete="name">
+                        </label>
+                        <label>E-mail
+                            <input type="email" name="email" required autocomplete="email">
+                        </label>
+                        <label>Message
+                            <textarea name="message" rows="5" required></textarea>
+                        </label>
+                        <button class="contact-submit" type="submit">Envoyer <i class="fas fa-paper-plane"></i></button>
+                        <p class="contact-form-msg" id="contactFormMsg" role="status"></p>
+                    </form>
+
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-col footer-brand">
+                <div class="logo-container">
+                    <img src="images/image-logo.png" alt="Logo Clinik Digitale" class="footer-logo-img">
+                    <div class="brand-name">
+                        <h1>INIK</h1>
+                        <span>D I G I T A L E</span>
+                    </div>
+                </div>
+                <p class="footer-desc">
+                    Le numérique, sous toutes ses formes.<br>
+                    Clinik Digitale SARL — implantée  à Cotonou capitale économique du Bénin.
+                </p>
+                <form class="newsletter-form" onsubmit="event.preventDefault();">
+                    <input type="email" placeholder="VOTRE ADRESSE MAIL" required aria-label="Votre adresse email">
+                    <button type="submit">S'INSCRIRE</button>
+                </form>
+                <p class="newsletter-legal">
+                    En vous inscrivant vous acceptez notre <a href="#">politique de confidentialité</a>
+                </p>
+            </div>
+
+            <div class="footer-col footer-nav">
+                <h4 class="footer-title">NAVIGATION</h4>
+                <ul class="footer-links">
+                    <li><a href="#" class="hero-page-link" data-page="accueil">Accueil</a></li>
+                    <li><a href="#" class="hero-page-link" data-page="apropos">À propos</a></li>
+                    <li><a href="#" class="hero-page-link" data-page="solutions">Solutions</a></li>
+                    <li><a href="#" class="hero-page-link" data-page="audit-conseil">Audit et conseil</a></li>
+                    <li><a href="#" class="hero-page-link" data-page="formation">Formation</a></li>
+                    <li><a href="#" class="hero-page-link" data-page="contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col footer-contact">
+                <h4 class="footer-title">CONTACT</h4>
+                <div class="contact-block">
+                    <strong>Bénin</strong>
+                    <p><i class="fas fa-map-marker-alt"></i> Cotonou, St Jean, Rue de la maison de la société civile</p>
+                    <p><i class="fas fa-envelope"></i> info@techco-groupe.com</p>
+                    <p><i class="fas fa-phone-alt"></i> +229 41 23 07 07</p>
+                </div>
+                <div class="contact-block">
+                    <strong></strong>
+                    <p><i class="fas fa-phone-alt"></i> +229 62 61 61 24</p>
+                </div>
+            </div>
+
+            <div class="footer-col footer-newsletter">
+                <h4 class="footer-title">REJOIGNEZ-NOUS</h4>
+                <p class="newsletter-text">
+                    Rejoignez la communauté et soyez les premiers au courant de nos actualités et des nouveaux produits Clinik Digitale.
+                </p>
+                <div class="social-icons">
+                    <a href="http://www.linkedin.com/in/clinik-digitale-10a7961b9/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://www.facebook.com/clinik.digit" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-container">
+                <p>© 2026 Clinik Digitale SARL. Tous droits réservés.</p>
+                <div class="footer-legal-links">
+                    <a href="#">Mentions légales</a>
+                    <a href="#">Politique de confidentialité</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/isotope/isotope.pkgd.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
